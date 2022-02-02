@@ -1,4 +1,4 @@
-|Design objective |Points| Drone with Chemical |Car with Chemicals to extinguish | Car with Water to extinguish| Drone with Water|
+|Design objective |Points| Drone with Chemical |Robot with Chemicals to extinguish | Robot with Water to extinguish| Drone with Water|
 |----|----|----|----|----|----|
 |Safety|9| Datum|++|++|+|
 |Easy of use|3|Datum|+|++|++|
